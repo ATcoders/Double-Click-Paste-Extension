@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Double Click Paste",
+  "version": "1.0",
+  "description": "Paste clipboard text on double-click in inputs or editable fields.",
+  "permissions": ["clipboardRead", "activeTab"],
+  "host_permissions": ["*://*/*"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end",
+      "all_frames": true
+    }
+  ]
+}
